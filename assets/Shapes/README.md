@@ -1,0 +1,1 @@
+These are the soft background shapes from the douzone.com home page, copied as is. `img_mian_shape_01.png` is an 813×813 pale blue-gray ring and `img_mian_shape_02.png` a 405×405 pale lavender disc. Both are semi-transparent. Place them behind content on `surface` or `surface-subtle`, partly off the edge, and never on top of text.
