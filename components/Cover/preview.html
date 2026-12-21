@@ -1,0 +1,47 @@
+<!-- @dsCard height=300 -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+  html, body { margin: 0; background: var(--surface); }
+  .cover { position: relative; width: 960px; height: 300px; overflow: hidden; background: var(--surface); font-family: var(--font-deck); }
+  svg { position: absolute; left: 0; top: 0; }
+  .sky { fill: var(--blue-600); }
+  .royal { fill: var(--violet-600); }
+  .navy { fill: var(--navy-900); }
+  .tint { fill: var(--tint-blue); }
+  .ring-sky { fill: none; stroke: var(--logo-sky); stroke-width: 5px; }
+  .ring-w { fill: none; stroke: var(--surface); stroke-width: 5px; }
+  .text { position: absolute; left: 48px; right: 48px; bottom: 40px; }
+  .name { margin: 0; font-size: 64px; line-height: .95; font-weight: 700; letter-spacing: -0.025em; color: var(--navy-900); white-space: nowrap; }
+  .tag { margin: 16px 0 0; max-width: 440px; font-size: 14px; line-height: 1.5; color: var(--slate-600); letter-spacing: -0.025em; }
+</style>
+</head>
+<body>
+<div class="cover">
+  <svg width="960" height="300" viewBox="0 0 960 300" aria-hidden="true">
+    <!--
+      blocks: navy-900 480×112, blue-600 240×112, violet-600 80×112, tint-blue 160×112; all radius-none (DOUZONE_2026 panels are square)
+      arrangement: top-band skeleton (the name is too wide for the 440px zone): one strip of unequal bands like the deck's stacked composition bar, tint at the left, the AX violet as a narrow accent before the navy
+      pattern: the wordmark's O as a ring (logo-sky on the tint, white on the navy), the one shape Douzone repeats across web and decks
+      scales: band widths from space-80 multiples (160/240/400), height 112px, ring r=11 with a 5px stroke as in .title-desc, gaps 0
+    -->
+    <rect class="tint" x="0" y="0" width="160" height="112"/>
+    <rect class="sky" x="160" y="0" width="240" height="112"/>
+    <rect class="royal" x="400" y="0" width="80" height="112"/>
+    <rect class="navy" x="480" y="0" width="480" height="112"/>
+    <circle class="ring-sky" cx="48" cy="56" r="11"/>
+    <circle class="ring-sky" cx="96" cy="56" r="11"/>
+    <circle class="ring-w" cx="640" cy="56" r="11"/>
+    <circle class="ring-w" cx="688" cy="56" r="11"/>
+    <circle class="ring-w" cx="736" cy="56" r="11"/>
+  </svg>
+  <div class="text">
+    <h1 class="name">Douzone Design System</h1>
+    <p class="tag">Authentic innovation, AX and More — 문서·덱과 웹을 위한 더존 디자인 기준.</p>
+  </div>
+</div>
+</body>
+</html>
