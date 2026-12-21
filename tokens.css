@@ -1,0 +1,109 @@
+/* Douzone Design System — generated from tokens.json */
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Thin.woff2") format("woff2"); font-weight: 100; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-ExtraLight.woff2") format("woff2"); font-weight: 200; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Light.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-SemiBold.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-ExtraBold.woff2") format("woff2"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "Pretendard"; src: url("fonts/Pretendard-Black.woff2") format("woff2"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "Noto Sans KR"; src: url("fonts/NotoSansKR-Light.woff2") format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Noto Sans KR"; src: url("fonts/NotoSansKR-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Noto Sans KR"; src: url("fonts/NotoSansKR-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Noto Sans KR"; src: url("fonts/NotoSansKR-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root {
+  --brand-sky: #00aaf0;
+  --brand-gradient-start: #00a4ed;
+  --brand-gradient-end: #1471ef;
+  --ink: #000000;
+  --ink-strong: #272a33;
+  --gray-900: #111111;
+  --gray-850: #262626;
+  --gray-700: #454545;
+  --gray-650: #4b4e53;
+  --gray-600: #4f4f4f;
+  --gray-500: #666666;
+  --gray-450: #767676;
+  --gray-400: #999999;
+  --line-strong: #d9d9d9;
+  --line: #dddddd;
+  --line-subtle: #e5e5e5;
+  --line-faint: #eaeaea;
+  --surface: #ffffff;
+  --surface-subtle: #f8f9fa;
+  --surface-muted: #f5f5f5;
+  --surface-cool: #f2f3f4;
+  --navy-deep: #060d1a;
+  --navy-900: #14254c;
+  --navy-800: #202d43;
+  --slate-700: #35465d;
+  --slate-600: #53647c;
+  --slate-500: #5c6e84;
+  --slate-300: #95a8bd;
+  --blue-600: #005fdb;
+  --blue-500: #006eff;
+  --indigo-500: #374bff;
+  --indigo-800: #1e3282;
+  --violet-600: #5601ff;
+  --violet-400: #8947ff;
+  --purple-400: #b932ff;
+  --sky-300: #5daeff;
+  --sky-100: #c5e1ff;
+  --logo-sky: #00aaff;
+  --teal-700: #087e86;
+  --orange-700: #bb4d12;
+  --red-700: #c00000;
+  --deck-panel: #f5f7fb;
+  --deck-panel-label: #e6eefb;
+  --tint-blue: #edf3fd;
+  --tint-teal: #eaf6f6;
+  --tint-orange: #fff0e5;
+  --rule: #dde5f1;
+  --rule-strong: #d0d9e4;
+  --space-4: 4px;
+  --space-9: 9px;
+  --space-10: 10px;
+  --space-20: 20px;
+  --space-47: 47px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --slide-margin: 38px;
+  --slide-title-top: 30px;
+  --slide-content-top: 104px;
+  --slide-footer-y: 513px;
+  --panel-gap: 8px;
+  --panel-pad: 9px;
+  --radius-none: 0;
+  --radius-xs: 3px;
+  --radius-md: 10px;
+  --radius-pill: 60px;
+  --radius-round: 50%;
+  --control-md: 44px;
+  --control-lg: 64px;
+  --hairline: 1px;
+  --accent-bar: 4px;
+  --header-bar: 20px;
+  --font-sans: Pretendard, "Noto Sans KR", -apple-system, system-ui, "Segoe UI", sans-serif;
+  --font-deck: Pretendard, "Noto Sans KR", -apple-system, system-ui, "Segoe UI", sans-serif;
+}
+.deck-cover-title { font-family: var(--font-deck); font-size: 36px; line-height: 1.25; font-weight: 700; }
+.deck-section-sub { font-family: var(--font-deck); font-size: 18.75px; line-height: 1.3; font-weight: 700; }
+.deck-kpi-lg { font-family: var(--font-deck); font-size: 27px; line-height: 1.2; font-weight: 700; }
+.deck-title { font-family: var(--font-deck); font-size: 23px; line-height: 1.3; font-weight: 700; }
+.deck-kpi { font-family: var(--font-deck); font-size: 22px; line-height: 1.2; font-weight: 700; }
+.deck-agenda-no { font-family: var(--font-deck); font-size: 17px; line-height: 1.2; font-weight: 700; }
+.deck-card-title { font-family: var(--font-deck); font-size: 12px; line-height: 1.35; font-weight: 700; }
+.deck-subtitle { font-family: var(--font-deck); font-size: 10.5px; line-height: 1.45; font-weight: 400; }
+.deck-body { font-family: var(--font-deck); font-size: 9px; line-height: 1.45; font-weight: 400; }
+.deck-breadcrumb { font-family: var(--font-deck); font-size: 9px; line-height: 1.3; font-weight: 700; }
+.deck-caption { font-family: var(--font-deck); font-size: 7.5px; line-height: 1.35; font-weight: 400; }
+.display { font-family: var(--font-sans); font-size: 44px; line-height: 1.47; font-weight: 600; letter-spacing: -0.025em; }
+.title { font-family: var(--font-sans); font-size: 42px; line-height: 62px; font-weight: 500; letter-spacing: -0.025em; }
+.heading { font-family: var(--font-sans); font-size: 28px; line-height: 1.4642; font-weight: 700; letter-spacing: -0.7px; }
+.subtitle { font-family: var(--font-sans); font-size: 25px; line-height: 1.5; font-weight: 500; letter-spacing: -0.7px; }
+.eyebrow { font-family: var(--font-sans); font-size: 18px; line-height: 27px; font-weight: 500; letter-spacing: -0.025em; }
+.body-lg { font-family: var(--font-sans); font-size: 18px; line-height: 1.5; font-weight: 400; letter-spacing: -0.025em; }
+.body { font-family: var(--font-sans); font-size: 16px; line-height: 1.6; font-weight: 400; letter-spacing: -0.025em; }
+.body-sm { font-family: var(--font-sans); font-size: 14px; line-height: 1.6; font-weight: 400; letter-spacing: -0.025em; }
+.caption { font-family: var(--font-sans); font-size: 12px; line-height: 1.4; font-weight: 400; letter-spacing: -0.025em; }
